@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interior Design Studio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Design Studio</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to Our Interior Design Studio</h1>
+        <p>Transforming spaces into dreams.</p>
+        <button onclick="scrollToSection('about')">Learn More</button>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We specialize in modern, functional, and aesthetic interior designs tailored to your needs.</p>
+    </section>
+
+    <section id="portfolio">
+        <h2>Portfolio</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/300x200?text=Living+Room" alt="Living Room Design" onclick="openModal(this)">
+
+            
+            <img src="https://via.placeholder.com/300x200?text=Kitchen" alt="Kitchen Design" onclick="openModal(this)">
+            <img src="https://via.placeholder.com/300x200?text=Bedroom" alt="Bedroom Design" onclick="openModal(this)">
+            <img src="https://via.placeholder.com/300x200?text=Office" alt="Office Design" onclick="openModal(this)">
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Modal for image viewing -->
+    <div id="modal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <img id="modalImg" src="" alt="">
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Interior Design Studio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
